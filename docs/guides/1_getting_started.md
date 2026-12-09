@@ -329,7 +329,7 @@ You'll receive your validation results, and if it says **VALID**, then you're go
 
     - Using Psych-DS to generate a machine-readable data dictionary
     - More complex specification rules, such as sidecar metadata and the `.psychds-ignore` file
-    - Using the validator in the CLI (currently), or inside R or Python (upcoming)
+    - Using the validator in the CLI, or inside R via the [`psychds`](https://psych-ds.github.io/psychds-r/) package
 
 !!! tip "Get Involved"
     We are in the process of testing the validator to see how well it works for people, and collecting example datasets to publicize. Come give us feedback by either:
