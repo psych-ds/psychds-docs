@@ -133,9 +133,8 @@ To be compliant with Psych-DS, focus on two key aspects:
 !!! tip "The Psych-DS team provides validation tools across multiple platforms:"
 
     - [Browser-based](https://psych-ds.github.io/validator/) (best option for most researchers)
-    - [npm package](https://www.npmjs.com/package/psychds-validator) (best option for developers)
-    - Python library (coming soon)
-    - R package (coming soon)
+    - [npm package / CLI](https://www.npmjs.com/package/psychds-validator) (best option for developers)
+    - [R package (`psychds`)](https://psych-ds.github.io/psychds-r/) (Shiny dashboard and helper functions for R users)
 
 !!! info "Features"
 
